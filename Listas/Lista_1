@@ -1,0 +1,72 @@
+### A Pluto.jl notebook ###
+# v0.20.23
+
+using Markdown
+using InteractiveUtils
+
+# ╔═╡ 1bf326e3-b7cb-4f13-baae-fd92b471153d
+#Exercicio-1
+
+function soma(n)
+	sum = 0
+	for i in 1:n 
+		sum = i + sum
+	end
+	return sum
+end
+
+# ╔═╡ 23edc2bb-13f6-4957-83cf-7e5ea38e9132
+#Exercicio-2
+
+function SomaMultiplos(k)
+	som = 0
+	for i in 1:k
+		if i % 3 == 0 || i % 5 == 0
+			som += i
+		end
+	end
+	return som
+end
+
+
+# ╔═╡ 1439ba2d-e5fc-44aa-835f-7d4a1ba10516
+#Exercicio - 3
+
+function MediaAritmetica(nums)
+	lista = []
+	for k in 1:nums
+		append!(lista, k)
+	end
+	media = sum(lista)/length(lista)
+	return media
+end
+	
+
+# ╔═╡ 044593a2-5f01-412e-97df-8218ebb6a1dc
+#Exercicio - 4
+
+
+
+# ╔═╡ 00000000-0000-0000-0000-000000000001
+PLUTO_PROJECT_TOML_CONTENTS = """
+[deps]
+"""
+
+# ╔═╡ 00000000-0000-0000-0000-000000000002
+PLUTO_MANIFEST_TOML_CONTENTS = """
+# This file is machine-generated - editing it directly is not advised
+
+julia_version = "1.12.5"
+manifest_format = "2.0"
+project_hash = "71853c6197a6a7f222db0f1978c7cb232b87c5ee"
+
+[deps]
+"""
+
+# ╔═╡ Cell order:
+# ╠═1bf326e3-b7cb-4f13-baae-fd92b471153d
+# ╠═23edc2bb-13f6-4957-83cf-7e5ea38e9132
+# ╠═1439ba2d-e5fc-44aa-835f-7d4a1ba10516
+# ╠═044593a2-5f01-412e-97df-8218ebb6a1dc
+# ╟─00000000-0000-0000-0000-000000000001
+# ╟─00000000-0000-0000-0000-000000000002
